@@ -1,3 +1,5 @@
+> #angular-cli
+
 The Angular CLI is powerful, and with v6, all of the configuration will be done in the `angular.json` file. Go ahead and open it now.
 
 We will want to use the cli in order to generate components, services and modules (etc). 
