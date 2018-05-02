@@ -1,4 +1,4 @@
-# Getting started
+## Dev environment
 Make sure that your dev environment is setup for angular (angular cli should be installed). This is the version that we will be working with today:
 
 ```
@@ -28,4 +28,14 @@ webpack                           4.6.0
 
 Note that I'm using a bunch of release candidates, so once v6 comes out, most of this tutorial shouldn't need to change
 
-Run: `ng new Telemoji` to create a new project. Awesome, we are ready to go!
+## New Project
+
+Run: `ng new Telemoji` to create a new project. 
+
+It's that easy to get started! If you open up your `src` directory you will see the `app.module.ts` where our `AppComponent` is bootstrapped.
+
+Awesome, we are ready to go!
+
+## Start the project
+
+Go ahead and run `npm start` to start the project and you should see the default content running in your browser (:
