@@ -32,9 +32,10 @@ const routes: Routes = [
 All of those components should open up when you go the the respective paths in the browser!
 
 ## Redirecting Routes
-We want to redirect anyone coming to the base route to home, we can do this by adding:
+We want to redirect anyone coming to the base route or an unknown to home, we can do this by adding:
 ```
-  { path: '', redirectTo: '/home', pathMatch: 'full' }
+  { path: '', redirectTo: '/home', pathMatch: 'full' },
+  { path: '**', redirectTo: '/home' },
 ```
 
 ## Route Parameters
