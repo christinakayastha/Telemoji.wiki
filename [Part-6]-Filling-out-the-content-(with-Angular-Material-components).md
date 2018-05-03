@@ -34,3 +34,7 @@ Let's go ahead and add all of functionality needed to get the app working. (Don'
 You can use the mockups _here_ for reference. 
 
 If you are stuck go ahead and checkout the branch in order to get all of these components, but play around with all of the components that Material offers!
+
+## Notes
+* Main docs here: https://material.angular.io/components/categories
+* I found that not all the modules are listed in the docs (eg ripple) but they are documented from here: https://github.com/angular/material2
