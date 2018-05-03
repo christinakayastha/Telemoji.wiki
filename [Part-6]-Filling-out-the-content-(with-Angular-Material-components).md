@@ -14,22 +14,22 @@ In that file go ahead and import + export the `MatButtonModule`. Then in our `ho
 ## Adding in basic functionality
 Let's go ahead and add all of functionality needed to get the app working. (Don't worry, we will want to edit styles and themes later on!) For now go ahead and add the following to each of the components:
 * app.component
- * Toolbar - the header that shows up no matter what page you are on
-  * The toolbar should have a menu with links to login/out, and settings
+  * Toolbar - the header that shows up no matter what page you are on
+    * The toolbar should have a menu with links to login/out, and settings
 * home.component
- * New Game Button
- * Join Game Button
+  * New Game Button
+  * Join Game Button
 * join.component
- * GameId Text Input
- * Name Text Input
- * Emoji Text Input
- * Join Button
+  * GameId Text Input
+  * Name Text Input
+  * Emoji Text Input
+  * Join Button
 * game.component
- * Share link
- * Players List
+  * Share link
+  * Players List
 * results.component
- * Tabs for each of the players results
- * List for messages
+  * Tabs for each of the players results
+  * List for messages
 
 You can use the mockups _here_ for reference. 
 
