@@ -14,4 +14,6 @@ UPDATE src/app/app.module.ts (804 bytes)
 UPDATE src/index.html (472 bytes)
 UPDATE node_modules/@angular/material/prebuilt-themes/indigo-pink.css (56101 bytes)
 ```
-This is saying that these files were updated with the angularMaterial setup. And that's it! Now you are ready to start importing material components and using them in the app :D
+This is saying that these files were updated with the angularMaterial setup. You'll notice that other than adding the dependency, it has also added Material to the app module and imported the necessary fonts. It's picked a prebuilt theme which we are fine using right now.
+
+And that's it! Now you are ready to start importing material components and using them in the app :D
